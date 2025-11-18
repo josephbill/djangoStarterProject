@@ -41,8 +41,30 @@ python manage.py startapp <nameoftheapp>
 2. __init__.py : indicates the app is a python application 
 3. admin.py : used to register models for the django admin panel 
 4. apps.py : contains the app configurations 
-5. models.py : defines the database models (tables)
+5. models.py : defines the database models (tables/schemas)
 6. tests.py : contains test cases for the app 
 7. views.py : handle request-response logic (functional/controller)
 8. urls.py (manually created on app level) : define url patterns 
 for the app
+
+### MVT - Model : data :  views : actions for dataset  ::  Templates :: Interface 
+
+## Run migrations 
+1. Activate the app -> project/settings.py : Installed_apps => add your app name.
+2. python manage.py makemigrations -> create the schema to be exported to the database engine:MySQL,SQLITE 
+3. python manage.py migrate -> to export 
+
+## Create A super admin (super user)
+1. python manage.py createsuperuser => cli based interface , username and password 
+2. run the project 
+3. For any model created you can be able to manage that data 
+baseurl/admin
+4. Register the models that will be managed by the admin.
+   app package folder -> admin.py
+
+### Templates : -> client facing elements creation -> HTML , CSS  -> Utilize data from backend 
+## JINJATEMPLATING : 
+html mixed with some python coding 
+1. View action to render the html 
+2. Then send data via that action 
+3. Create the templates package which will host the html pages 
